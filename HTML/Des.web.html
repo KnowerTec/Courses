@@ -1,72 +1,45 @@
 <!DOCTYPE html>
-<html>
-	<head>
-		<meta charset="utf-8">
-		<link rel="shortcut icon" href="../imagenes/Programación.jpeg">
-		<link rel="stylesheet" type="text/css" href="../CSS/Resposive.css">
-		<link rel="stylesheet" type="text/css" href="../CSS/Menú.css">
-		<title>Desarrollo Web</title>
-	</head>
-	<header>
-			<nav>
-				<ul class="menu-horizontal">
-					<li>
-						<a href="Menú.html">Menú</a>
-					</li>
-					<li>
-						<a href="Med.html">Anterior</a>
-					</li>
-					<li>
-						<a href="Sim.prog.html">Siguiente</a>
-					</li>
-				</ul>
-			</nav>
-		</header>
-	</head>
-	<br><br>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Recursos y cursos de Desarrollo Web en Cursos para todos.">
+  <title>Desarrollo Web | Cursos para todos</title>
+  <link rel="icon" href="../imagenes/Programación.jpeg">
+  <link rel="stylesheet" href="../CSS/Menú.css">
+  <link rel="stylesheet" href="../CSS/Navegacion.css">
+</head>
 <body>
-	<center>
-		<table border="2">
-			<td>
-				<a target="_blank" href="https://www.youtube.com/watch?v=kN1XP-Bef7w">
-					<img src="../imagenes/HTML.png">
-				</a>
-			</td>
-			<td>
-				<a target="_blank" href="https://www.youtube.com/watch?v=OWKXEJN67FE">
-					<img src="../imagenes/CSS.png">
-				</a>
-			</td>
-			<td>
-				<a target="_blank" href="https://www.youtube.com/watch?v=z95mZVUcJ-E">
-					<img src="../imagenes/JAVASCRIPT.png">
-					Nivel Junior
-				</a>
-			</td>
-			<td>
-				<a target="_blank" href="https://www.youtube.com/watch?v=xOinGb2MZSk&pp=ygUzIEN1cnNvIGRlIEpBVkFTQ1JJUFQgZGVzZGUgQ0VSTyAoQ29tcGxldG8pIC0gTml2ZWwg">
-					<img src="../imagenes/JAVASCRIPT.png">
-					Nivel Medio
-				</a>
-			</td>
-			<td>
-				<a target="_blank" href="https://www.youtube.com/watch?v=EbMi1Qj4rVE&pp=ygUzIEN1cnNvIGRlIEpBVkFTQ1JJUFQgZGVzZGUgQ0VSTyAoQ29tcGxldG8pIC0gTml2ZWwg">
-					<img src="../imagenes/JAVASCRIPT.png">
-					Nivel Master
-				</a>
-			</td>
-		</table>
-		<br>
-		<table border="2">
-			<td>
-				<a target="_blank" href="https://www.youtube.com/watch?v=yIr_1CasXkM&pp=ygUFcmVhY3Q%3D"><img src="../imagenes/React.png"></a>
-			</td>
-			<td>
-				<a target="_blank" href="https://www.youtube.com/watch?v=bjuinw-bLK0&list=PL2PZw96yQChyD79_mtqY_oBdyiCdRJnJa">
-					<img src="../imagenes/Flet.png">
-				</a>
-			</td>
-		</table>
-	</center>
-	</body>
+  <header class="encabezado">
+    <nav class="navegacion" aria-label="Navegación entre páginas">
+      <a class="nav-anterior" href="Med.html"><span aria-hidden="true">←</span><span>Anterior</span></a>
+<a class="nav-inicio" href="../index.html" aria-label="Volver al menú principal"><span aria-hidden="true">⌂</span><span>Inicio</span></a>
+<a class="nav-siguiente" href="Sim.prog.html"><span>Siguiente</span><span aria-hidden="true">→</span></a>
+    </nav>
+  </header>
+
+  <main class="contenido">
+    <h1>Desarrollo Web</h1>
+    <section class="galeria" aria-label="Cursos y recursos de Desarrollo Web">
+      <article class="tarjeta">
+        <a class="tarjeta-enlace" href="https://www.youtube.com/watch?v=kN1XP-Bef7w" target="_blank" rel="noopener noreferrer">
+          <img src="../imagenes/HTML.png" alt="HTML" loading="lazy">
+          <span>HTML</span>
+        </a>
+      </article>
+      <article class="tarjeta">
+        <a class="tarjeta-enlace" href="https://www.youtube.com/watch?v=OWKXEJN67FE" target="_blank" rel="noopener noreferrer">
+          <img src="../imagenes/CSS.png" alt="CSS" loading="lazy">
+          <span>CSS</span>
+        </a>
+      </article>
+      <article class="tarjeta">
+        <a class="tarjeta-enlace" href="https://www.youtube.com/watch?v=bjuinw-bLK0&amp;list=PL2PZw96yQChyD79_mtqY_oBdyiCdRJnJa" target="_blank" rel="noopener noreferrer">
+          <img src="../imagenes/Flet.png" alt="Flet" loading="lazy">
+          <span>Flet</span>
+        </a>
+      </article>
+    </section>
+  </main>
+</body>
 </html>

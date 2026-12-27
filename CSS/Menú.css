@@ -1,46 +1,179 @@
- *{
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-        font-family: "open sans";
-    }
-    nav{
-        max-width: 100%;
-        margin: auto;
-        background-color: white;
-        font-size: 30px;
-        margin-top: 0;
-    }
-    .menu-horizontal{
-        list-style: none;
-        display: flex;
-        justify-content: space-around;
-    }
-    .menu-horizontal > li > a{
-        display: green;
-        padding: 15px 20px;
-        color: #1676E5;;
-        text-decoration: none;
-    }
-    .menu-horizontal > li:hover{
-        background-color: white;
-    }
-    .menu-vertical{
-        position: absolute;
-        display: none;
-        list-style: none;
-        width: 200px;
-        background-color: rgba(0, 0, 0, .0.5);
-    }
-.menu-horizontal li:hover .menu-vertical{
-    display: block;
+
+/* =====================================
+   CONFIGURACIÓN GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", Arial, sans-serif;
 }
-.menu-vertical{
-    background-color: white;
+
+/* =====================================
+   MENÚ PRINCIPAL
+===================================== */
+
+nav {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #ffffff;
+    font-size: 18px;
+    position: relative;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
 }
-.menu-vertical li a{
+
+/* Lista horizontal */
+
+.menu-horizontal {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Elementos del menú */
+
+.menu-horizontal > li {
+    position: relative;
+}
+
+/* Enlaces principales */
+
+.menu-horizontal > li > a {
     display: block;
-    color: #1676E5;;
-    padding: 15px 15px 15px 20px;
+    padding: 17px 20px;
+    color: #1676E5;
     text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+/* Efecto al pasar el cursor */
+
+.menu-horizontal > li:hover > a,
+.menu-horizontal > li:focus-within > a {
+    background-color: #1676E5;
+    color: #ffffff;
+}
+
+/* =====================================
+   SUBMENÚ VERTICAL
+===================================== */
+
+.menu-vertical {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: none;
+    list-style: none;
+    width: 230px;
+    background-color: #ffffff;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+/* Mostrar submenú */
+
+.menu-horizontal li:hover .menu-vertical,
+.menu-horizontal li:focus-within .menu-vertical {
+    display: block;
+}
+
+/* Enlaces del submenú */
+
+.menu-vertical li a {
+    display: block;
+    color: #1676E5;
+    padding: 13px 18px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+/* Efecto del submenú */
+
+.menu-vertical li a:hover,
+.menu-vertical li a:focus {
+    background-color: #1676E5;
+    color: #ffffff;
+}
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    nav {
+        font-size: 16px;
+    }
+
+    .menu-horizontal > li > a {
+        padding: 14px 12px;
+    }
+
+    .menu-vertical {
+        width: 210px;
+    }
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 650px) {
+
+    .menu-horizontal {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .menu-horizontal > li {
+        width: 100%;
+        text-align: center;
+        border-bottom: 1px solid #e5eaf2;
+    }
+
+    .menu-horizontal > li > a {
+        padding: 13px 10px;
+        font-size: 16px;
+    }
+
+    /* Submenú en celulares */
+
+    .menu-vertical {
+        position: static;
+        width: 100%;
+        border-radius: 0;
+        box-shadow: none;
+        background-color: #f2f5fa;
+    }
+
+    .menu-vertical li a {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+/* =====================================
+   CELULARES PEQUEÑOS
+===================================== */
+
+@media (max-width: 360px) {
+
+    .menu-horizontal > li > a {
+        font-size: 14px;
+        padding: 12px 8px;
+    }
+
+    .menu-vertical li a {
+        font-size: 13px;
+    }
 }

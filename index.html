@@ -1,30 +1,418 @@
+
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <link rel="shortcut icon" href="imagenes/Pc-Knower.png">
-        <link rel="stylesheet" type="text/css" href="CSS/Resposive.css">
-        <link rel="stylesheet" type="text/css" href="CSS/title.css">
-        <link rel="stylesheet" type="text/css" href="CSS/Footer.css">
-        <link rel="stylesheet" type="text/css" href="CSS/Video.css">
-        <script src="https://kit.fontawesome.com/f61fd6f73a.js" crossorigin="anonymous"></script>
-        <title>Bienvenido</title>
-    </head>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Cursos para todos | Aprende y descubre</title>
+
+    <!-- Icono -->
+    <link rel="shortcut icon" href="imagenes/Pc-Knower.png">
+
+    <!-- Hojas de estilo -->
+    <link rel="stylesheet" href="CSS/Menú.css">
+    <link rel="stylesheet" href="CSS/Menú-Course.css">
+    <link rel="stylesheet" href="CSS/Slider.css">
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/f61fd6f73a.js"
+        crossorigin="anonymous"></script>
+</head>
+
 <body>
-    <h1 class="title">Bienvenido</h1>
-    <br>
-    <center>
-         <video controls>
-        <source src="video/intro.mp4">
-    </video>
-    <br>
-    <font size="50%" color="blue"><button><a href="HTML/Menú.html">Comenzar</a></button></font>
-    </center>
- 	 <br><br><br><br><br><br><br><br><br>
-        <footer>
-		<a class="f" target="_blank" href="https://www.facebook.com/profile.php?id=100094056937932"><i class="fa-brands fa-facebook" style="color: #E2E6EC;"></i></a>
-		<a class="y" target="_blank" href="https://youtube.com/@knowertec?si=f3ZMgjoDsx60iHCC"><i class="fa-brands fa-youtube" style="color: #e10e0e;"></i>
-		<a class="W" target="_blank" href="https://chat.whatsapp.com/BU6t8J5DmFjBVr86Z3oiPa"><i class="fa-brands fa-whatsapp" style="color: #09c80d;"></i></a>
-	</footer>
-    </body>
+
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
+    <header class="Encabezado">
+
+        <nav class="Navegacion" aria-label="Navegación principal">
+
+            <ul class="menu-horizontal">
+
+                <li><a href="HTML/Med.html">Medicina</a></li>
+
+                <li><a href="HTML/Des.web.html">Desarrollo web</a></li>
+
+                <li><a href="HTML/Sim.prog.html">
+                    Simuladores de programación
+                </a></li>
+
+                <li><a href="HTML/Progra.html">
+                    Lenguajes de programación
+                </a></li>
+
+                <li><a href="HTML/ing.Soft.html">
+                    Ingeniería de software
+                </a></li>
+
+                <li><a href="HTML/CMS.html">CMS</a></li>
+                <li><a href="HTML/FrameWork.html">FrameWork</a></li>
+                <li>
+                    <a href="https://dostinhurtado.com/site/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ofimática y edición
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- PRESENTACIÓN -->
+        <section class="Presentacion">
+
+            <h1>Cursos para todos</h1>
+
+            <p>
+                Explora, aprende y desarrolla nuevas habilidades.
+                Encuentra recursos educativos sobre tecnología,
+                programación, informática y otras áreas del conocimiento.
+            </p>
+
+            <a href="#Recursos" class="Boton-Explorar">
+                Explorar recursos
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+
+        </section>
+
+
+        <!-- ÁREAS DE CONOCIMIENTO -->
+        <section class="Seccion-Lenguajes">
+
+            <h2>Explora nuestras áreas de conocimiento</h2>
+
+            <p>
+                Descubre diferentes tecnologías y disciplinas
+                que puedes aprender.
+            </p>
+
+            <div class="Lenguajes-de-programación">
+
+                <ul>
+
+                    <li>
+                        <img src="imagenes/HTML.png"
+                             alt="HTML">
+                    </li>
+
+                    <li>
+                        <img src="imagenes/CSS.png"
+                             alt="CSS">
+                    </li>
+
+                    <li>
+                        <img src="imagenes/JAVASCRIPT.png"
+                             alt="JavaScript">
+                    </li>
+
+                    <li>
+                        <img src="imagenes/Python.png"
+                             alt="Python">
+                    </li>
+
+                    <li>
+                        <img src="imagenes/PHP.png"
+                             alt="PHP">
+                    </li>
+
+                    <li>
+                        <img src="imagenes/Dart.png"
+                             alt="Dart">
+                    </li>
+
+                    <li>
+                        <img src="imagenes/C.jpeg"
+                             alt="Lenguaje C">
+                    </li>
+
+                    <li>
+                        <img src="imagenes/C++.jpg"
+                             alt="C++">
+                    </li>
+
+                    <li>
+                        <img src="imagenes/JAVA.png"
+                             alt="Java">
+                    </li>
+
+                    <li>
+                        <img src="imagenes/Medicina.jpg"
+                             alt="Medicina">
+                    </li>
+
+                    <li>
+                        <img src="imagenes/Microsoft_Office.jpg"
+                             alt="Microsoft Office">
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECURSOS Y HERRAMIENTAS -->
+        <section class="Seccion-Recursos" id="Recursos">
+
+            <div class="Encabezado-Seccion">
+
+                <span class="Etiqueta-Seccion">
+                    RECURSOS EDUCATIVOS
+                </span>
+
+                <h2>Herramientas y servicios que debes conocer</h2>
+
+                <p>
+                    Conoce diferentes plataformas y tecnologías
+                    que pueden ayudarte en tus proyectos,
+                    estudios y actividades profesionales.
+                </p>
+
+            </div>
+
+
+            <div class="Contenedor-Recursos">
+
+                <!-- HOSTING -->
+                <article class="Tarjeta-Recurso">
+
+                    <div class="Icono-Recurso">
+                        <i class="fa-solid fa-server"></i>
+                    </div>
+
+                    <h3>Alojamiento web</h3>
+
+                    <p>
+                        Aprende sobre servicios para publicar
+                        y alojar tus páginas web en Internet.
+                    </p>
+
+                    <a href="https://www.youtube.com/watch?v=hikoV1Q9EzY"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver tutorial
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <img src="imagenes/Hontinger.png"
+                         alt="Servicio de alojamiento web">
+
+                </article>
+
+
+                <!-- BASE DE DATOS -->
+                <article class="Tarjeta-Recurso">
+
+                    <div class="Icono-Recurso">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+
+                    <h3>Publicación de bases de datos</h3>
+
+                    <p>
+                        Conoce servicios que permiten crear,
+                        administrar y publicar bases de datos.
+                    </p>
+
+                    <a href="https://www.youtube.com/watch?v=gQCXIUbwKJU"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver tutorial
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <img src="imagenes/Base_de_Datos.png"
+                         alt="Servicio de bases de datos">
+
+                </article>
+
+
+                <!-- TIENDAS ONLINE -->
+                <article class="Tarjeta-Recurso">
+
+                    <div class="Icono-Recurso">
+                        <i class="fa-solid fa-store"></i>
+                    </div>
+
+                    <h3>Tiendas en línea</h3>
+
+                    <p>
+                        Descubre herramientas para crear
+                        y administrar tu propia tienda virtual.
+                    </p>
+
+                    <a href="https://youtu.be/PpTW1lQInTc?si=jhyRbI7sGEVW4W3z"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver tutorial
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <img src="imagenes/CloudStore.jpeg"
+                         alt="Servicio de tiendas en línea">
+
+                </article>
+
+
+                <!-- AUTOMATIZACIÓN -->
+                <article class="Tarjeta-Recurso">
+
+                    <div class="Icono-Recurso">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+
+                    <h3>Automatización de negocios</h3>
+
+                    <p>
+                        Aprende cómo automatizar procesos
+                        y actividades de un negocio digital.
+                    </p>
+
+                    <a href="https://www.youtube.com/watch?v=4eRPQmzO_Nw"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver tutorial
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <img src="imagenes/n8n.png"
+                         alt="Herramienta n8n">
+
+                </article>
+
+
+                <!-- AGENTES IA -->
+                <article class="Tarjeta-Recurso">
+
+                    <div class="Icono-Recurso">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+
+                    <h3>Agentes de inteligencia artificial</h3>
+
+                    <p>
+                        Descubre herramientas para crear
+                        agentes inteligentes con IA.
+                    </p>
+
+                    <a href="https://www.youtube.com/watch?v=1aEl-KIeFGE"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver tutorial
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <img src="imagenes/OpenClaw.png"
+                         alt="OpenClaw">
+
+                </article>
+
+
+                <!-- SEGURIDAD -->
+                <article class="Tarjeta-Recurso">
+
+                    <div class="Icono-Recurso">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+
+                    <h3>Seguridad informática</h3>
+
+                    <p>
+                        Aprende conceptos y herramientas
+                        relacionados con la seguridad en Internet.
+                    </p>
+
+                    <a href="https://www.youtube.com/watch?v=W6_kByv_Lo0"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver tutorial
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <img src="imagenes/SI.jpg"
+                         alt="Seguridad informática">
+
+                </article>
+
+
+                <!-- INTELIGENCIA ARTIFICIAL -->
+                <article class="Tarjeta-Recurso">
+
+                    <div class="Icono-Recurso">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+
+                    <h3>Inteligencia artificial</h3>
+
+                    <p>
+                        Conoce herramientas y aplicaciones
+                        basadas en inteligencia artificial.
+                    </p>
+
+                    <a href="https://www.youtube.com/watch?v=ZLheIoICg7A&t=9s&pp=0gcJCcQLAYcqIYzv"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver tutorial
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <img src="imagenes/IA.jpg"
+                         alt="Inteligencia artificial">
+
+                </article>
+
+
+                <!-- DOCKER -->
+                <article class="Tarjeta-Recurso">
+
+                    <div class="Icono-Recurso">
+                        <i class="fa-brands fa-docker"></i>
+                    </div>
+
+                    <h3>Docker</h3>
+
+                    <p>
+                        Aprende sobre contenedores y herramientas
+                        para el desarrollo y despliegue de aplicaciones.
+                    </p>
+
+                    <a href="https://www.youtube.com/watch?v=aYwcDTJdczQ"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver tutorial
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <img src="imagenes/Docker.png"
+                         alt="Docker">
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="Pie-Pagina">
+
+        <p>
+            Aprende, explora y descubre nuevos conocimientos.
+        </p>
+
+    </footer>
+    <script src="JavaScript/Aviso.js"></script>
+</body>
 </html>
