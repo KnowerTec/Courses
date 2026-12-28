@@ -11,49 +11,55 @@
 }
 
 /* =====================================
-   MENÚ PRINCIPAL
+   ENCABEZADO Y NAVEGACIÓN
 ===================================== */
 
-nav {
+.Encabezado {
     width: 100%;
-    max-width: 100%;
-    margin: 0 auto;
-    background-color: #ffffff;
-    font-size: 18px;
     position: relative;
     z-index: 1000;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
 }
 
-/* Lista horizontal */
+.Navegacion {
+    width: 100%;
+    min-height: 65px;
+    background-color: #ffffff;
+    position: relative;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* =====================================
+   MENÚ DE ESCRITORIO
+===================================== */
 
 .menu-horizontal {
+    width: 100%;
+    min-height: 65px;
     list-style: none;
+
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
 }
 
-/* Elementos del menú */
-
 .menu-horizontal > li {
     position: relative;
 }
 
-/* Enlaces principales */
-
 .menu-horizontal > li > a {
     display: block;
-    padding: 17px 20px;
+    padding: 17px 15px;
+
     color: #1676E5;
     text-decoration: none;
+    font-size: 16px;
     font-weight: 600;
-    transition: background-color 0.3s ease,
-                color 0.3s ease;
+
+    transition: 0.3s ease;
 }
 
-/* Efecto al pasar el cursor */
+/* Efectos de los enlaces */
 
 .menu-horizontal > li:hover > a,
 .menu-horizontal > li:focus-within > a {
@@ -62,65 +68,131 @@ nav {
 }
 
 /* =====================================
-   SUBMENÚ VERTICAL
+   BOTÓN HAMBURGUESA
 ===================================== */
 
-.menu-vertical {
-    position: absolute;
-    top: 100%;
-    left: 0;
+/* Ocultar el checkbox */
+
+.menu-checkbox {
     display: none;
-    list-style: none;
-    width: 230px;
-    background-color: #ffffff;
-    border-radius: 0 0 8px 8px;
-    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
-    overflow: hidden;
 }
 
-/* Mostrar submenú */
+/* Ocultar el botón en escritorio */
 
-.menu-horizontal li:hover .menu-vertical,
-.menu-horizontal li:focus-within .menu-vertical {
-    display: block;
-}
-
-/* Enlaces del submenú */
-
-.menu-vertical li a {
-    display: block;
-    color: #1676E5;
-    padding: 13px 18px;
-    text-decoration: none;
-    font-size: 16px;
-    transition: background-color 0.3s ease,
-                color 0.3s ease;
-}
-
-/* Efecto del submenú */
-
-.menu-vertical li a:hover,
-.menu-vertical li a:focus {
-    background-color: #1676E5;
-    color: #ffffff;
+.menu-icono {
+    display: none;
 }
 
 /* =====================================
-   TABLETS
+   TABLETS Y PANTALLAS PEQUEÑAS
 ===================================== */
 
-@media (max-width: 900px) {
+@media (max-width: 950px) {
 
-    nav {
-        font-size: 16px;
+    /* Mostrar el botón hamburguesa */
+
+    .Navegacion {
+        min-height: 65px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 0 20px;
+    }
+
+    .menu-icono {
+        width: 45px;
+        height: 45px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+
+        cursor: pointer;
+        border-radius: 7px;
+        transition: background-color 0.3s ease;
+    }
+
+    .menu-icono:hover {
+        background-color: #eaf3ff;
+    }
+
+    /* Las tres líneas del botón */
+
+    .menu-icono span {
+        width: 27px;
+        height: 3px;
+
+        background-color: #1676E5;
+        border-radius: 5px;
+
+        transition: 0.3s ease;
+    }
+
+    /* Ocultar el menú horizontal */
+
+    .menu-horizontal {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+        max-height: calc(100vh - 65px);
+        overflow-y: auto;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        background-color: #ffffff;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.13);
+        border-top: 1px solid #e5eaf2;
+    }
+
+    /* Mostrar el menú al pulsar el botón */
+
+    .menu-checkbox:checked ~ .menu-horizontal {
+        display: flex;
+    }
+
+    /* Transformar las líneas en una X */
+
+    .menu-checkbox:checked + .menu-icono span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+
+    .menu-checkbox:checked + .menu-icono span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-checkbox:checked + .menu-icono span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+
+    /* Elementos del menú */
+
+    .menu-horizontal > li {
+        width: 100%;
+        border-bottom: 1px solid #e8edf5;
     }
 
     .menu-horizontal > li > a {
-        padding: 14px 12px;
+        width: 100%;
+        padding: 16px 22px;
+
+        font-size: 16px;
+        text-align: left;
+
+        transition: 0.2s ease;
     }
 
-    .menu-vertical {
-        width: 210px;
+    .menu-horizontal > li > a:hover,
+    .menu-horizontal > li > a:focus {
+        background-color: #1676E5;
+        color: #ffffff;
+        padding-left: 30px;
     }
 }
 
@@ -128,37 +200,25 @@ nav {
    CELULARES
 ===================================== */
 
-@media (max-width: 650px) {
+@media (max-width: 480px) {
 
-    .menu-horizontal {
-        flex-direction: column;
-        align-items: stretch;
+    .Navegacion {
+        min-height: 60px;
+        padding: 0 15px;
     }
 
-    .menu-horizontal > li {
-        width: 100%;
-        text-align: center;
-        border-bottom: 1px solid #e5eaf2;
+    .menu-icono {
+        width: 42px;
+        height: 42px;
+    }
+
+    .menu-horizontal {
+        max-height: calc(100vh - 60px);
     }
 
     .menu-horizontal > li > a {
-        padding: 13px 10px;
-        font-size: 16px;
-    }
-
-    /* Submenú en celulares */
-
-    .menu-vertical {
-        position: static;
-        width: 100%;
-        border-radius: 0;
-        box-shadow: none;
-        background-color: #f2f5fa;
-    }
-
-    .menu-vertical li a {
-        padding: 12px;
-        font-size: 14px;
+        padding: 15px 18px;
+        font-size: 15px;
     }
 }
 
@@ -169,11 +229,11 @@ nav {
 @media (max-width: 360px) {
 
     .menu-horizontal > li > a {
+        padding: 14px 15px;
         font-size: 14px;
-        padding: 12px 8px;
     }
 
-    .menu-vertical li a {
-        font-size: 13px;
+    .menu-icono span {
+        width: 25px;
     }
 }

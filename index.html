@@ -23,46 +23,65 @@
 
 <body>
 
-    <!-- ENCABEZADO Y NAVEGACIÓN -->
-    <header class="Encabezado">
+   
+<!-- ENCABEZADO Y NAVEGACIÓN -->
+<header class="Encabezado">
 
-        <nav class="Navegacion" aria-label="Navegación principal">
+    <nav class="Navegacion" aria-label="Navegación principal">
 
-            <ul class="menu-horizontal">
+        <!-- CONTROL DEL MENÚ MÓVIL -->
+        <input type="checkbox" id="menu-hamburguesa" class="menu-checkbox">
 
-                <li><a href="https://knowertec.github.io/Knowledge/">Knowledge</a></li>
+        <label for="menu-hamburguesa" class="menu-icono" aria-label="Abrir o cerrar menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
 
-                <li><a href="HTML/Med.html">Medicina</a></li>
+        <!-- MENÚ PRINCIPAL -->
+        <ul class="menu-horizontal">
 
-                <li><a href="HTML/Des.web.html">Desarrollo web</a></li>
+            <li><a href="https://knowertec.github.io/Knowledge/">Knowledge</a></li>
 
-                <li><a href="HTML/Sim.prog.html">
+            <li><a href="HTML/Med.html">Medicina</a></li>
+
+            <li><a href="HTML/Des.web.html">Desarrollo web</a></li>
+
+            <li>
+                <a href="HTML/Sim.prog.html">
                     Simuladores de programación
-                </a></li>
+                </a>
+            </li>
 
-                <li><a href="HTML/Progra.html">
+            <li>
+                <a href="HTML/Progra.html">
                     Lenguajes de programación
-                </a></li>
+                </a>
+            </li>
 
-                <li><a href="HTML/ing.Soft.html">
+            <li>
+                <a href="HTML/ing.Soft.html">
                     Ingeniería de software
-                </a></li>
+                </a>
+            </li>
 
-                <li><a href="HTML/CMS.html">CMS</a></li>
-                <li><a href="HTML/FrameWork.html">FrameWork</a></li>
-                <li>
-                    <a href="https://dostinhurtado.com/site/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Ofimática y edición
-                    </a>
-                </li>
+            <li><a href="HTML/CMS.html">CMS</a></li>
 
-            </ul>
+            <li><a href="HTML/FrameWork.html">Frameworks</a></li>
 
-        </nav>
+            <li>
+                <a href="https://dostinhurtado.com/site/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Ofimática y edición
+                </a>
+            </li>
 
-    </header>
+        </ul>
+
+    </nav>
+
+</header>
 
 
     <!-- CONTENIDO PRINCIPAL -->
@@ -415,6 +434,6 @@
         </p>
 
     </footer>
-    <script src="JavaScript/Aviso.js"></script>
+    <script src="JavaScript/Aviso-Cursos.js"></script>
 </body>
 </html>
